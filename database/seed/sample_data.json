@@ -1,0 +1,3813 @@
+{
+  "users": [
+    {
+      "_id": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "name": "EventEase Admin",
+      "email": "admin@eventease.com",
+      "password": "$2a$10$JYLsVz/j0tNthJw/lQDqkOu3iP0wJRXLXLu/jHZ5V6zGcfHog5pIK",
+      "phone": "+91 9800000001",
+      "role": "admin",
+      "address": {
+        "street": "MG Road",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560001"
+      },
+      "isActive": true,
+      "lastLoginAt": null,
+      "createdAt": {
+        "$date": "2026-12-13T17:44:04.773Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:04.773Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9641c8eeae696bde9f1"
+      },
+      "name": "Ananya Sharma",
+      "email": "ananya@example.com",
+      "password": "$2a$10$GGCqzmOIn9VrSt6xSgWnQePJMojQvTveVwrn5MbCbr5q6lX6DYMu6",
+      "phone": "+91 9845011111",
+      "role": "customer",
+      "address": {
+        "street": "Indiranagar",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560038"
+      },
+      "isActive": true,
+      "lastLoginAt": null,
+      "createdAt": {
+        "$date": "2026-12-13T17:44:04.868Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:04.868Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9641c8eeae696bde9f2"
+      },
+      "name": "Rahul Verma",
+      "email": "rahul@example.com",
+      "password": "$2a$10$n1xdixJNbcymveyZpaBU2eCTHZKZWsOHliqY4nbRSOtj8tKTKPYye",
+      "phone": "+91 9845022222",
+      "role": "customer",
+      "address": {
+        "street": "Koramangala",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560034"
+      },
+      "isActive": true,
+      "lastLoginAt": null,
+      "createdAt": {
+        "$date": "2026-12-13T17:44:04.868Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:04.868Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9641c8eeae696bde9f3"
+      },
+      "name": "Priya Nair",
+      "email": "priya@example.com",
+      "password": "$2a$10$jw42EnddYPJpnikZYszOqu4T1s9HVqm5//DxlinJFrVvSDQs1MbCC",
+      "phone": "+91 9845033333",
+      "role": "customer",
+      "address": {
+        "street": "Banjara Hills",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "500034"
+      },
+      "isActive": true,
+      "lastLoginAt": null,
+      "createdAt": {
+        "$date": "2026-12-13T17:44:04.868Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:04.868Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1eda08924bf7a7e55f8c28"
+      },
+      "name": "Sai Samarth L",
+      "email": "saisamudln11@gmail.com",
+      "password": "$2a$10$7kv7IOHws2X3z.2sbJUtX./Nmr3kog8V766pSaWZ4xV275TBGwyk.",
+      "phone": "9999999999",
+      "role": "customer",
+      "address": {
+        "street": "",
+        "city": "",
+        "state": "",
+        "pincode": ""
+      },
+      "isActive": true,
+      "lastLoginAt": {
+        "$date": "2026-12-13T17:50:56.831Z"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:46:48.924Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:50:56.834Z"
+      },
+      "__v": 0
+    }
+  ],
+  "events": [
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9f5"
+      },
+      "name": "Wedding",
+      "description": "Traditional and destination wedding ceremonies and receptions.",
+      "categoryType": "milestone",
+      "icon": "rings",
+      "imageUrl": "",
+      "typicalDurationHours": 12,
+      "defaultGuestRange": {
+        "min": 150,
+        "max": 1500
+      },
+      "isCustom": false,
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "wedding",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.118Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.118Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9f7"
+      },
+      "name": "Engagement",
+      "description": "Ring ceremonies and pre-wedding family celebrations.",
+      "categoryType": "milestone",
+      "icon": "sparkles",
+      "imageUrl": "",
+      "typicalDurationHours": 5,
+      "defaultGuestRange": {
+        "min": 50,
+        "max": 400
+      },
+      "isCustom": false,
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "engagement",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9f8"
+      },
+      "name": "Corporate Event",
+      "description": "Conferences, product launches, annual galas, and team offsites.",
+      "categoryType": "corporate",
+      "icon": "briefcase",
+      "imageUrl": "",
+      "typicalDurationHours": 8,
+      "defaultGuestRange": {
+        "min": 40,
+        "max": 1000
+      },
+      "isCustom": false,
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "corporate-event",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9f4"
+      },
+      "name": "Birthday Party",
+      "description": "Milestone birthdays, kids parties, and surprise celebrations.",
+      "categoryType": "social",
+      "icon": "cake",
+      "imageUrl": "",
+      "typicalDurationHours": 4,
+      "defaultGuestRange": {
+        "min": 20,
+        "max": 200
+      },
+      "isCustom": false,
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "birthday-party",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.118Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.118Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9f6"
+      },
+      "name": "Anniversary",
+      "description": "Silver, golden, and intimate wedding anniversary gatherings.",
+      "categoryType": "milestone",
+      "icon": "heart",
+      "imageUrl": "",
+      "typicalDurationHours": 5,
+      "defaultGuestRange": {
+        "min": 30,
+        "max": 250
+      },
+      "isCustom": false,
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "anniversary",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9f9"
+      },
+      "name": "Reunion",
+      "description": "Alumni meets, family get-togethers, and batch reunions.",
+      "categoryType": "social",
+      "icon": "users",
+      "imageUrl": "",
+      "typicalDurationHours": 5,
+      "defaultGuestRange": {
+        "min": 30,
+        "max": 300
+      },
+      "isCustom": false,
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "reunion",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9fa"
+      },
+      "name": "Baby Shower",
+      "description": "Warm celebrations welcoming new arrivals with family and friends.",
+      "categoryType": "social",
+      "icon": "baby",
+      "imageUrl": "",
+      "typicalDurationHours": 4,
+      "defaultGuestRange": {
+        "min": 25,
+        "max": 150
+      },
+      "isCustom": false,
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "baby-shower",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9fb"
+      },
+      "name": "Custom Event",
+      "description": "Flexible category for exhibitions, workshops, or bespoke occasions.",
+      "categoryType": "custom",
+      "icon": "star",
+      "imageUrl": "",
+      "typicalDurationHours": 6,
+      "defaultGuestRange": {
+        "min": 10,
+        "max": 1000
+      },
+      "isCustom": true,
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "custom-event",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.119Z"
+      },
+      "__v": 0
+    }
+  ],
+  "venues": [
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9fc"
+      },
+      "name": "The Royal Orchid Grand Hotel",
+      "category": "hotel",
+      "description": "Luxury 5-star hotel ballroom with crystal chandeliers, valet parking, and gourmet kitchens.",
+      "location": {
+        "address": "12 Residency Road",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560025",
+        "landmark": "Near Richmond Circle",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 80,
+        "maxGuests": 500
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Valet Parking",
+        "Wi-Fi",
+        "Stage",
+        "Sound System",
+        "Bridal Suite",
+        "Power Backup"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3",
+          "caption": "Grand Ballroom",
+          "isPrimary": true
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 120000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 8000,
+        "securityDeposit": 25000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 8041112233",
+        "email": "events@royalorchid.example.com",
+        "managerName": "Vikram Rao"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 64
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "the-royal-orchid-grand-hotel-bengaluru",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9fd"
+      },
+      "name": "Emerald Palms Lakefront Resort",
+      "category": "resort",
+      "description": "Scenic lakeside resort featuring lush lawns, poolside decks, and cottage stays for destination events.",
+      "location": {
+        "address": "45 Kanakapura Main Road",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560062",
+        "landmark": "Near Art of Living Ashram",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 60,
+        "maxGuests": 400
+      },
+      "facilities": [
+        "Poolside Lawn",
+        "Guest Rooms",
+        "Parking",
+        "Power Backup",
+        "Wi-Fi",
+        "Outdoor Bar"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+          "caption": "Lakefront Lawn",
+          "isPrimary": true
+        }
+      ],
+      "pricing": {
+        "pricingModel": "hybrid",
+        "basePrice": 95000,
+        "pricePerHour": 5000,
+        "pricePerPerson": 350,
+        "cleaningFee": 7500,
+        "securityDeposit": 20000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 8042223344",
+        "email": "bookings@emeraldpalms.example.com",
+        "managerName": "Meera Iyer"
+      },
+      "rating": {
+        "average": 4.7,
+        "count": 48
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "emerald-palms-lakefront-resort-bengaluru",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea01"
+      },
+      "name": "Sapphire Crown Banquet Hall",
+      "category": "banquet_hall",
+      "description": "Intimate and stylish banquet space ideal for birthdays, baby showers, anniversaries, and cocktail dinners.",
+      "location": {
+        "address": "302 100 Feet Road, Indiranagar",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560038",
+        "landmark": "Near CMH Road Metro",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 25,
+        "maxGuests": 180
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Wi-Fi",
+        "Sound System",
+        "DJ Console",
+        "Parking",
+        "Stage"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3",
+          "caption": "Banquet Interior",
+          "isPrimary": true
+        }
+      ],
+      "pricing": {
+        "pricingModel": "per_person",
+        "basePrice": 30000,
+        "pricePerHour": 0,
+        "pricePerPerson": 750,
+        "cleaningFee": 3000,
+        "securityDeposit": 10000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 8043334455",
+        "email": "hello@sapphirecrown.example.com",
+        "managerName": "Neha Kapoor"
+      },
+      "rating": {
+        "average": 4.6,
+        "count": 71
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "sapphire-crown-banquet-hall-bengaluru",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9fe"
+      },
+      "name": "Sri Venkateswara Heritage Choultry",
+      "category": "choultry",
+      "description": "Traditional spacious choultry with dedicated mandapam, dining hall, and Vedic ritual facilities.",
+      "location": {
+        "address": "88 Bull Temple Road, Basavanagudi",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560019",
+        "landmark": "Opposite Bugle Rock Park",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 150,
+        "maxGuests": 900
+      },
+      "facilities": [
+        "Dining Hall",
+        "Mandapam",
+        "Parking",
+        "Power Backup",
+        "Changing Rooms",
+        "Kitchen Access"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2",
+          "caption": "Traditional Mandapam",
+          "isPrimary": true
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 75000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 5000,
+        "securityDeposit": 15000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 8026611122",
+        "email": "desk@svchoultry.example.com",
+        "managerName": "Srinivas Murthy"
+      },
+      "rating": {
+        "average": 4.5,
+        "count": 92
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "sri-venkateswara-heritage-choultry-bengaluru",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea00"
+      },
+      "name": "Deccan Summit Convention Centre",
+      "category": "convention_centre",
+      "description": "Enterprise-grade convention auditorium with 4K LED walls, breakout rooms, and high-density Wi-Fi.",
+      "location": {
+        "address": "Plot 19, HITEC City Main Road",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "500081",
+        "landmark": "Near Cyber Towers",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 100,
+        "maxGuests": 1500
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Wi-Fi",
+        "LED Wall",
+        "Projector",
+        "Sound System",
+        "Breakout Rooms",
+        "Valet Parking"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678",
+          "caption": "Convention Auditorium",
+          "isPrimary": true
+        }
+      ],
+      "pricing": {
+        "pricingModel": "per_hour",
+        "basePrice": 20000,
+        "pricePerHour": 18000,
+        "pricePerPerson": 0,
+        "cleaningFee": 10000,
+        "securityDeposit": 30000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 4023118899",
+        "email": "concierge@deccansummit.example.com",
+        "managerName": "Arjun Reddy"
+      },
+      "rating": {
+        "average": 4.9,
+        "count": 39
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "deccan-summit-convention-centre-hyderabad",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea02"
+      },
+      "name": "Meadowbrook Open-Air Gardens",
+      "category": "outdoor_space",
+      "description": "Starlit botanical garden lawn with fairy-light canopy, gazebo stage, and open-air dining courtyard.",
+      "location": {
+        "address": "77 Koregaon Park Annexe",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411001",
+        "landmark": "Near Osho Garden",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 50,
+        "maxGuests": 450
+      },
+      "facilities": [
+        "Open Lawn",
+        "Gazebo Stage",
+        "Ambient Lighting",
+        "Parking",
+        "Power Backup",
+        "Green Rooms"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1519225421980-715cb0215aed",
+          "caption": "Garden Courtyard",
+          "isPrimary": true
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 65000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 4500,
+        "securityDeposit": 15000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        }
+      ],
+      "availableTimeSlots": [
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 2026119988",
+        "email": "events@meadowbrook.example.com",
+        "managerName": "Rohan Deshmukh"
+      },
+      "rating": {
+        "average": 4.7,
+        "count": 44
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "meadowbrook-open-air-gardens-pune",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea03"
+      },
+      "name": "Marina Bay Terrace Banquet",
+      "category": "banquet_hall",
+      "description": "Sea-breeze rooftop banquet hall with panoramic terrace, ideal for corporate mixers and milestone celebrations.",
+      "location": {
+        "address": "15 East Coast Road, Thiruvanmiyur",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "pincode": "600041",
+        "landmark": "Near Marundeeswarar Temple",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 40,
+        "maxGuests": 250
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Terrace View",
+        "Parking",
+        "Wi-Fi",
+        "Sound System",
+        "Projector"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622",
+          "caption": "Rooftop Terrace",
+          "isPrimary": true
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 55000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 4000,
+        "securityDeposit": 12000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 4424417766",
+        "email": "contact@marinabayterrace.example.com",
+        "managerName": "Karthik Subramanian"
+      },
+      "rating": {
+        "average": 4.4,
+        "count": 29
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "marina-bay-terrace-banquet-chennai",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bde9ff"
+      },
+      "name": "Kalyani Royal Marriage Hall",
+      "category": "marriage_hall",
+      "description": "Modern air-conditioned marriage hall with grand stage, dining floor, and ample two/four-wheeler parking.",
+      "location": {
+        "address": "214 Hunsur Road",
+        "city": "Mysuru",
+        "state": "Karnataka",
+        "pincode": "570012",
+        "landmark": "Near Kalamandir",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 200,
+        "maxGuests": 1200
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Parking",
+        "Stage",
+        "Dining Hall",
+        "Bridal Suite",
+        "Elevator"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1519741497674-611481863552",
+          "caption": "Main Wedding Hall",
+          "isPrimary": true
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 90000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 6000,
+        "securityDeposit": 20000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 8212445566",
+        "email": "info@kalyanihall.example.com",
+        "managerName": "Raghavendra Hegde"
+      },
+      "rating": {
+        "average": 4.6,
+        "count": 55
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "kalyani-royal-marriage-hall-mysuru",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea06"
+      },
+      "name": "Aura Grand BKC Hotel",
+      "category": "hotel",
+      "description": "Sleek contemporary 5-star hotel ballroom in Bandra Kurla Complex with mood lighting and champagne foyer.",
+      "location": {
+        "address": "G Block, Bandra Kurla Complex",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400051",
+        "landmark": "Near Jio World Centre",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 50,
+        "maxGuests": 380
+      },
+      "facilities": [
+        "Air Conditioning",
+        "LED Wall & Stage",
+        "Valet Parking",
+        "VIP Green Room",
+        "High-Speed Wi-Fi"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+          "caption": "BKC Ballroom",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Pre-Function Foyer",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 160000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 8500,
+        "securityDeposit": 30000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 2266113344",
+        "email": "events@aurabkc.example.com",
+        "managerName": "Kabir Malhotra"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 164
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "aura-grand-bkc-hotel-mumbai",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea07"
+      },
+      "name": "The Imperial Conservatory",
+      "category": "banquet_hall",
+      "description": "Glass-enclosed botanical conservatory with soaring skylights, marble flooring, and indoor-outdoor flow.",
+      "location": {
+        "address": "Aerocity Hospitality District",
+        "city": "Delhi NCR",
+        "state": "Delhi",
+        "pincode": "110037",
+        "landmark": "Near IGI Terminal 3",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 60,
+        "maxGuests": 450
+      },
+      "facilities": [
+        "Glass Atrium",
+        "Air Conditioning",
+        "Valet Parking",
+        "In-house AV System",
+        "VIP Lounge"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Glass Atrium",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1510076857177-7470076d4098?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Evening Reception",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 175000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 9000,
+        "securityDeposit": 35000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 1144556677",
+        "email": "concierge@imperialconservatory.example.com",
+        "managerName": "Aditi Khanna"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 131
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "the-imperial-conservatory-delhi-ncr",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea08"
+      },
+      "name": "Juhu Seafront Resort",
+      "category": "resort",
+      "description": "Ocean-facing resort lawns with private cabanas, sunset deck, and luxury suites for destination celebrations.",
+      "location": {
+        "address": "Juhu Tara Road",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400049",
+        "landmark": "Near Juhu Beach",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 80,
+        "maxGuests": 550
+      },
+      "facilities": [
+        "Oceanfront Lawn",
+        "Poolside Deck",
+        "Valet Parking",
+        "Guest Suites",
+        "Power Backup"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Resort Poolside",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Evening Lawn",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 185000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 9000,
+        "securityDeposit": 30000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 2266881122",
+        "email": "events@juhuseafront.example.com",
+        "managerName": "Rhea Kapoor"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 112
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "juhu-seafront-resort-mumbai",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea09"
+      },
+      "name": "Sahyadri Grand Convention Centre",
+      "category": "convention_centre",
+      "description": "Expansive pillarless convention centre in Powai with 4K projection, simultaneous translation booths, and VIP lounges.",
+      "location": {
+        "address": "Hiranandani Gardens, Powai",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400076",
+        "landmark": "Near Powai Lake",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 150,
+        "maxGuests": 1400
+      },
+      "facilities": [
+        "Pillarless Main Hall",
+        "4K Projection",
+        "Breakout Rooms",
+        "High-Speed Wi-Fi",
+        "Valet Parking"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Main Auditorium",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Expo Foyer",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 210000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 11000,
+        "securityDeposit": 35000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 2244990011",
+        "email": "bookings@sahyadriconvention.example.com",
+        "managerName": "Siddharth Joshi"
+      },
+      "rating": {
+        "average": 4.7,
+        "count": 84
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "sahyadri-grand-convention-centre-mumbai",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea0a"
+      },
+      "name": "Golconda Heritage Resort",
+      "category": "resort",
+      "description": "Lush 10-acre resort near Gandipet Lake with stone archways, amphitheatre seating, and royal banquet lawns.",
+      "location": {
+        "address": "Gandipet Lake Road",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "500075",
+        "landmark": "Near Osman Sagar",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 100,
+        "maxGuests": 700
+      },
+      "facilities": [
+        "Lakeview Lawn",
+        "Guest Cottages",
+        "Valet Parking",
+        "Bridal Suite",
+        "Power Backup"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Heritage Courtyard",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Poolside Lawns",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 135000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 7000,
+        "securityDeposit": 25000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 4023445566",
+        "email": "stay@golcondaresort.example.com",
+        "managerName": "Farhan Ali"
+      },
+      "rating": {
+        "average": 4.7,
+        "count": 76
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "golconda-heritage-resort-hyderabad",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea0b"
+      },
+      "name": "Nizamuddin Royal Marriage Hall",
+      "category": "marriage_hall",
+      "description": "Grand air-conditioned marriage hall in Jubilee Hills with ornate chandeliers, separate dining hall, and valet parking.",
+      "location": {
+        "address": "Road No. 36, Jubilee Hills",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "500033",
+        "landmark": "Near Peddamma Temple",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 150,
+        "maxGuests": 950
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Separate Dining Hall",
+        "Bridal Suite",
+        "Valet Parking",
+        "Power Backup"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Grand Marriage Hall",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Floral Stage",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 98000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 6000,
+        "securityDeposit": 20000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 4023557788",
+        "email": "desk@nizamuddinhall.example.com",
+        "managerName": "Zoya Begum"
+      },
+      "rating": {
+        "average": 4.6,
+        "count": 94
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "nizamuddin-royal-marriage-hall-hyderabad",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea0c"
+      },
+      "name": "Kapaleeshwarar Heritage Choultry",
+      "category": "choultry",
+      "description": "Authentic Mylapore temple-architecture choultry with teakwood mandapam, AC dining wing, and 10 guest rooms.",
+      "location": {
+        "address": "42 Luz Church Road, Mylapore",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "pincode": "600004",
+        "landmark": "Near Kapaleeshwarar Temple",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 150,
+        "maxGuests": 850
+      },
+      "facilities": [
+        "Traditional Mandapam",
+        "Air Conditioning",
+        "Dining Hall",
+        "10 Guest Rooms",
+        "Parking"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Traditional Mandapam",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Dining Wing",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 85000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 5000,
+        "securityDeposit": 15000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 4424981122",
+        "email": "office@kapaleeshwararchoultry.example.com",
+        "managerName": "Sundaram Iyer"
+      },
+      "rating": {
+        "average": 4.7,
+        "count": 145
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "kapaleeshwarar-heritage-choultry-chennai",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea0d"
+      },
+      "name": "Coromandel Convention Plaza",
+      "category": "convention_centre",
+      "description": "Modern convention & exhibition hall on OMR with modular acoustic walls, stage rigging, and high-speed fiber.",
+      "location": {
+        "address": "110 Old Mahabalipuram Road",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "pincode": "600097",
+        "landmark": "Near Tidel Park",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 120,
+        "maxGuests": 1200
+      },
+      "facilities": [
+        "Modular Hall",
+        "4K LED Wall",
+        "High-Speed Wi-Fi",
+        "Breakout Suites",
+        "Parking for 400 Cars"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Conference Hall",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Stage & Lighting",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 155000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 8000,
+        "securityDeposit": 25000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 4422548899",
+        "email": "events@coromandelplaza.example.com",
+        "managerName": "Deepak Natarajan"
+      },
+      "rating": {
+        "average": 4.6,
+        "count": 62
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "coromandel-convention-plaza-chennai",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea0e"
+      },
+      "name": "Chamundi Hills Palace Hotel",
+      "category": "hotel",
+      "description": "Regal boutique palace hotel overlooking Chamundi Hills with heritage ballrooms and royal terrace dining.",
+      "location": {
+        "address": "18 Lalitha Mahal Road",
+        "city": "Mysuru",
+        "state": "Karnataka",
+        "pincode": "570011",
+        "landmark": "Near Chamundi Foothills",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 60,
+        "maxGuests": 420
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Heritage Ballroom",
+        "Valet Parking",
+        "Bridal Suite",
+        "Wi-Fi"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Palace Ballroom",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Royal Lounge",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 115000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 6000,
+        "securityDeposit": 20000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 8212471100",
+        "email": "royal@chamundipalace.example.com",
+        "managerName": "Darshan Urs"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 78
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "chamundi-hills-palace-hotel-mysuru",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea04"
+      },
+      "name": "Surya Vilas Heritage Resort",
+      "category": "resort",
+      "description": "Sandstone Rajputana courtyards, poolside mandap pavilions, and royal hospitality across 12 manicured acres.",
+      "location": {
+        "address": "Amer Palace Road, Kukas",
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "pincode": "302028",
+        "landmark": "Near Amer Fort",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 150,
+        "maxGuests": 900
+      },
+      "facilities": [
+        "Poolside Lawn",
+        "25 Guest Suites",
+        "Valet Parking",
+        "Bridal Suite",
+        "Power Backup",
+        "Helipad Access"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Palace Courtyard",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Poolside Pavilion",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 240000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 12000,
+        "securityDeposit": 40000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 1412224455",
+        "email": "royal@suryavilas.example.com",
+        "managerName": "Mahaveer Singh"
+      },
+      "rating": {
+        "average": 4.9,
+        "count": 98
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "surya-vilas-heritage-resort-jaipur",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea10"
+      },
+      "name": "Deccan Crest Banquet Hall",
+      "category": "banquet_hall",
+      "description": "Contemporary banquet hall in Baner with acoustic wood paneling, customizable LED mood lighting, and cocktail lounge.",
+      "location": {
+        "address": "Baner High Street",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411045",
+        "landmark": "Near Balewadi High Street",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 40,
+        "maxGuests": 280
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Mood Lighting",
+        "Sound System",
+        "Valet Parking",
+        "Wi-Fi"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Main Banquet",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Celebration Setup",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 78000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 4000,
+        "securityDeposit": 12000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 2027294455",
+        "email": "events@deccancrest.example.com",
+        "managerName": "Omkar Kulkarni"
+      },
+      "rating": {
+        "average": 4.7,
+        "count": 67
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "deccan-crest-banquet-hall-pune",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea11"
+      },
+      "name": "Sahyadri Mist Resort",
+      "category": "resort",
+      "description": "Hilltop valley-view resort in Mulshi with infinity deck, stone cottages, and open-air bonfire amphitheatre.",
+      "location": {
+        "address": "Mulshi Valley Road",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "412108",
+        "landmark": "Overlooking Mulshi Dam",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 50,
+        "maxGuests": 350
+      },
+      "facilities": [
+        "Valley-View Lawn",
+        "Guest Cottages",
+        "Poolside Deck",
+        "Parking",
+        "Power Backup"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Valley Lawn",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Infinity Deck",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 125000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 6500,
+        "securityDeposit": 20000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 2027441188",
+        "email": "bookings@sahyadrimist.example.com",
+        "managerName": "Tanvi Joshi"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 53
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "sahyadri-mist-resort-pune",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea12"
+      },
+      "name": "Amer Fort Heritage Choultry",
+      "category": "choultry",
+      "description": "Traditional Rajasthani haveli-style choultry with carved sandstone arches, courtyard mandap, and banquet dining.",
+      "location": {
+        "address": "14 Johari Bazaar Road",
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "pincode": "302003",
+        "landmark": "Near Hawa Mahal",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 120,
+        "maxGuests": 650
+      },
+      "facilities": [
+        "Courtyard Mandap",
+        "Dining Hall",
+        "Changing Rooms",
+        "Parking",
+        "Power Backup"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Haveli Courtyard",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Banquet Hall",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 92000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 5000,
+        "securityDeposit": 15000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 1412567788",
+        "email": "desk@amerchoultry.example.com",
+        "managerName": "Bhavani Rathore"
+      },
+      "rating": {
+        "average": 4.6,
+        "count": 81
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "amer-fort-heritage-choultry-jaipur",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea13"
+      },
+      "name": "Pink City Royal Marriage Hall",
+      "category": "marriage_hall",
+      "description": "Spacious air-conditioned marriage hall in Vaishali Nagar with grand stage, lush lawn annex, and 250-car parking.",
+      "location": {
+        "address": "Vaishali Nagar Main Road",
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "pincode": "302021",
+        "landmark": "Near Akshardham Temple",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 150,
+        "maxGuests": 1000
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Garden Annex",
+        "Bridal Suite",
+        "Parking",
+        "Power Backup"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Royal Marriage Hall",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Reception Stage",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 105000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 6000,
+        "securityDeposit": 20000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 1412359900",
+        "email": "info@pinkcityhall.example.com",
+        "managerName": "Gaurav Sharma"
+      },
+      "rating": {
+        "average": 4.7,
+        "count": 104
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "pink-city-royal-marriage-hall-jaipur",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea05"
+      },
+      "name": "Verandah By The Sea",
+      "category": "outdoor_space",
+      "description": "Palm-fringed coastal amphitheatre and sunset lawn overlooking the Arabian Sea for destination celebrations.",
+      "location": {
+        "address": "Candolim Beach Road",
+        "city": "Goa",
+        "state": "Goa",
+        "pincode": "403515",
+        "landmark": "Near Candolim Jetty",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 40,
+        "maxGuests": 350
+      },
+      "facilities": [
+        "Oceanfront Lawn",
+        "Weatherproof Pergola",
+        "Valet Parking",
+        "Bridal Lounge",
+        "Power Backup"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Sunset Lawn",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Coastal Pergola",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 145000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 7000,
+        "securityDeposit": 25000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        }
+      ],
+      "availableTimeSlots": [
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 8322449900",
+        "email": "sunset@verandahgoa.example.com",
+        "managerName": "Clara Fernandes"
+      },
+      "rating": {
+        "average": 4.9,
+        "count": 87
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "verandah-by-the-sea-goa",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea15"
+      },
+      "name": "Zuari Palms Resort",
+      "category": "resort",
+      "description": "Tropical palm-grove resort in South Goa with lagoon pool, sunset gazebo, and intimate boutique villas.",
+      "location": {
+        "address": "Cavelossim Beach Road",
+        "city": "Goa",
+        "state": "Goa",
+        "pincode": "403731",
+        "landmark": "Near Mobor Beach",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 40,
+        "maxGuests": 300
+      },
+      "facilities": [
+        "Lagoon Poolside",
+        "Boutique Villas",
+        "Valet Parking",
+        "Sound System",
+        "Power Backup"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Lagoon Poolside",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Sunset Deck",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 130000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 6500,
+        "securityDeposit": 20000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 8322871122",
+        "email": "stay@zuaripalms.example.com",
+        "managerName": "Sonia Dsouza"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 69
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "zuari-palms-resort-goa",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea16"
+      },
+      "name": "Lutyens Heritage Marriage Hall",
+      "category": "marriage_hall",
+      "description": "Classic colonial-inspired marriage hall in South Delhi with grand portico, indoor AC ballroom, and valet service.",
+      "location": {
+        "address": "Chattarpur Mandir Road",
+        "city": "Delhi NCR",
+        "state": "Delhi",
+        "pincode": "110074",
+        "landmark": "Near Chattarpur Metro",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 150,
+        "maxGuests": 1100
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Grand Portico",
+        "Bridal Suite",
+        "Valet Parking",
+        "Power Backup"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Ballroom Setup",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Grand Mandap",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 140000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 8000,
+        "securityDeposit": 25000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f7"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 1126801122",
+        "email": "events@lutyenshall.example.com",
+        "managerName": "Rajeshwar Oberoi"
+      },
+      "rating": {
+        "average": 4.7,
+        "count": 118
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "lutyens-heritage-marriage-hall-delhi-ncr",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea17"
+      },
+      "name": "Aravalli Greens Outdoor Estate",
+      "category": "outdoor_space",
+      "description": "Sprawling 6-acre farmhouse lawn in Gurugram framed by manicured cypress trees, glass gazebo, and starlit dining.",
+      "location": {
+        "address": "Golf Course Extension Road",
+        "city": "Delhi NCR",
+        "state": "Haryana",
+        "pincode": "122018",
+        "landmark": "Near Sector 62",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 60,
+        "maxGuests": 600
+      },
+      "facilities": [
+        "6-Acre Lawn",
+        "Glass Gazebo",
+        "Valet Parking",
+        "Power Backup",
+        "Green Rooms"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Estate Lawn",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Evening Celebration",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 155000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 7500,
+        "securityDeposit": 25000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        }
+      ],
+      "availableTimeSlots": [
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 1244119988",
+        "email": "bookings@aravalligreens.example.com",
+        "managerName": "Simran Kaur"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 82
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "aravalli-greens-outdoor-estate-delhi-ncr",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea0f"
+      },
+      "name": "Brindavan Botanical Lawn",
+      "category": "outdoor_space",
+      "description": "Open-air botanical garden estate with manicured hedges, fountain courtyard, and twilight fairy-light pergola.",
+      "location": {
+        "address": "KRS Road, Metagalli",
+        "city": "Mysuru",
+        "state": "Karnataka",
+        "pincode": "570016",
+        "landmark": "Near KRS Backwaters",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 50,
+        "maxGuests": 500
+      },
+      "facilities": [
+        "Botanical Lawn",
+        "Fountain Stage",
+        "Parking",
+        "Power Backup",
+        "Green Rooms"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Twilight Lawn",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Garden Pergola",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 70000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 4500,
+        "securityDeposit": 15000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f9"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        }
+      ],
+      "availableTimeSlots": [
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 8212582233",
+        "email": "hello@brindavanlawn.example.com",
+        "managerName": "Kavya Gowda"
+      },
+      "rating": {
+        "average": 4.6,
+        "count": 41
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "brindavan-botanical-lawn-mysuru",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea14"
+      },
+      "name": "Mandovi Bay Luxury Hotel",
+      "category": "hotel",
+      "description": "Riverside 5-star hotel in Panaji with pillarless crystal ballroom, riverfront terrace, and bespoke catering.",
+      "location": {
+        "address": "Dayanand Bandodkar Marg, Panaji",
+        "city": "Goa",
+        "state": "Goa",
+        "pincode": "403001",
+        "landmark": "Overlooking Mandovi River",
+        "coordinates": {
+          "type": "Point",
+          "coordinates": [
+            0,
+            0
+          ]
+        }
+      },
+      "capacity": {
+        "minGuests": 50,
+        "maxGuests": 400
+      },
+      "facilities": [
+        "Air Conditioning",
+        "Riverfront Terrace",
+        "Valet Parking",
+        "Wi-Fi",
+        "VIP Suite"
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Mandovi Ballroom",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Gala Dining",
+          "isPrimary": false
+        }
+      ],
+      "pricing": {
+        "pricingModel": "fixed",
+        "basePrice": 150000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 7500,
+        "securityDeposit": 25000
+      },
+      "supportedEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f5"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        }
+      ],
+      "availableTimeSlots": [
+        "morning",
+        "afternoon",
+        "evening",
+        "full_day"
+      ],
+      "contactInfo": {
+        "phone": "+91 8322423344",
+        "email": "events@mandovibay.example.com",
+        "managerName": "Nikhil Naik"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 91
+      },
+      "isActive": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "slug": "mandovi-bay-luxury-hotel-goa",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.161Z"
+      },
+      "__v": 0
+    }
+  ],
+  "services": [
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea19"
+      },
+      "name": "Executive Corporate Tea & Lunch",
+      "category": "catering",
+      "description": "Two tea/coffee breaks with snacks plus a 3-course executive working lunch.",
+      "pricingType": "per_person",
+      "price": 550,
+      "unitLabel": "per person",
+      "applicableEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f8"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fb"
+        }
+      ],
+      "vendorName": "SpiceCraft Culinary",
+      "isAvailable": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea1a"
+      },
+      "name": "Floral Mandap & Stage Decor",
+      "category": "decoration",
+      "description": "Fresh marigold, orchid, and drape floral staging customized to theme colors.",
+      "pricingType": "fixed",
+      "price": 35000,
+      "unitLabel": "per event",
+      "applicableEventTypes": [],
+      "vendorName": "BloomAura Designs",
+      "isAvailable": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea18"
+      },
+      "name": "Royal Feast Buffet Catering",
+      "category": "catering",
+      "description": "Multi-cuisine vegetarian & non-vegetarian buffet with live counters and desserts.",
+      "pricingType": "per_person",
+      "price": 850,
+      "unitLabel": "per person",
+      "applicableEventTypes": [],
+      "vendorName": "SpiceCraft Culinary",
+      "isAvailable": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea1b"
+      },
+      "name": "Balloon & Theme Party Decor",
+      "category": "decoration",
+      "description": "Custom backdrop arch, neon signage, and table centerpieces for parties.",
+      "pricingType": "fixed",
+      "price": 12000,
+      "unitLabel": "per event",
+      "applicableEventTypes": [
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f4"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9fa"
+        },
+        {
+          "$oid": "6b1ed9651c8eeae696bde9f6"
+        }
+      ],
+      "vendorName": "BloomAura Designs",
+      "isAvailable": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea1f"
+      },
+      "name": "Acoustic Live Band",
+      "category": "entertainment",
+      "description": "4-piece acoustic & fusion band performing 3 hours of live music.",
+      "pricingType": "fixed",
+      "price": 24000,
+      "unitLabel": "per event",
+      "applicableEventTypes": [],
+      "vendorName": "Raga & Rhythm Collective",
+      "isAvailable": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea1c"
+      },
+      "name": "Candid & Traditional Photography",
+      "category": "photography",
+      "description": "Two photographers covering candid moments and group portraits with edited album.",
+      "pricingType": "hourly",
+      "price": 4500,
+      "unitLabel": "per hour",
+      "applicableEventTypes": [],
+      "vendorName": "LensCraft Studio",
+      "isAvailable": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea20"
+      },
+      "name": "Ambient & Architectural Lighting",
+      "category": "lighting",
+      "description": "LED uplights, fairy canopies, moving-head beams, and DMX lighting console.",
+      "pricingType": "fixed",
+      "price": 15000,
+      "unitLabel": "per event",
+      "applicableEventTypes": [],
+      "vendorName": "LuminaFX",
+      "isAvailable": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea1d"
+      },
+      "name": "4K Cinematic Videography & Drone",
+      "category": "videography",
+      "description": "Full event 4K film, highlight reel, and licensed aerial drone footage.",
+      "pricingType": "fixed",
+      "price": 28000,
+      "unitLabel": "per event",
+      "applicableEventTypes": [],
+      "vendorName": "LensCraft Studio",
+      "isAvailable": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea21"
+      },
+      "name": "End-to-End Event Coordinator",
+      "category": "event_planning",
+      "description": "Dedicated lead planner and 2 on-site coordinators managing run-of-show.",
+      "pricingType": "fixed",
+      "price": 20000,
+      "unitLabel": "per event",
+      "applicableEventTypes": [],
+      "vendorName": "EventEase Concierge",
+      "isAvailable": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea1e"
+      },
+      "name": "Live DJ & Sound Entertainment",
+      "category": "entertainment",
+      "description": "Professional DJ, dual bass speakers, wireless mics, and curated playlist.",
+      "pricingType": "hourly",
+      "price": 3500,
+      "unitLabel": "per hour",
+      "applicableEventTypes": [],
+      "vendorName": "PulseBeat Audio",
+      "isAvailable": true,
+      "createdBy": {
+        "$oid": "6b1ed9641c8eeae696bde9f0"
+      },
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.178Z"
+      },
+      "__v": 0
+    }
+  ],
+  "bookings": [
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea22"
+      },
+      "customer": {
+        "$oid": "6b1ed9641c8eeae696bde9f1"
+      },
+      "venue": {
+        "$oid": "6b1ed9651c8eeae696bde9fc"
+      },
+      "eventType": {
+        "$oid": "6b1ed9651c8eeae696bde9f5"
+      },
+      "customEventName": "",
+      "eventDate": {
+        "$date": "2027-01-02T00:00:00Z"
+      },
+      "timeSlot": "full_day",
+      "durationHours": 12,
+      "guestCount": 350,
+      "specialRequests": "Vegetarian-only dining zone near main hall.",
+      "venueSnapshot": {
+        "name": "The Royal Orchid Grand Hotel",
+        "category": "hotel",
+        "city": "Bengaluru",
+        "pricingModel": "fixed",
+        "basePrice": 120000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 8000
+      },
+      "services": [
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea18"
+          },
+          "name": "Royal Feast Buffet Catering",
+          "category": "catering",
+          "pricingType": "per_person",
+          "unitPrice": 850,
+          "quantity": 350,
+          "calculatedCost": 297500
+        },
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea1a"
+          },
+          "name": "Floral Mandap & Stage Decor",
+          "category": "decoration",
+          "pricingType": "fixed",
+          "unitPrice": 35000,
+          "quantity": 1,
+          "calculatedCost": 35000
+        },
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea1c"
+          },
+          "name": "Candid & Traditional Photography",
+          "category": "photography",
+          "pricingType": "hourly",
+          "unitPrice": 4500,
+          "quantity": 12,
+          "calculatedCost": 54000
+        },
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea20"
+          },
+          "name": "Ambient & Architectural Lighting",
+          "category": "lighting",
+          "pricingType": "fixed",
+          "unitPrice": 15000,
+          "quantity": 1,
+          "calculatedCost": 15000
+        }
+      ],
+      "billing": {
+        "venueCharge": 180000,
+        "cleaningFee": 8000,
+        "servicesTotal": 401500,
+        "subtotal": 589500,
+        "taxRate": 0.18,
+        "taxAmount": 106110,
+        "discountAmount": 0,
+        "totalAmount": 695610,
+        "currency": "INR"
+      },
+      "bookingStatus": "confirmed",
+      "paymentStatus": "paid",
+      "confirmedAt": {
+        "$date": "2026-12-13T17:44:05.182Z"
+      },
+      "cancelledAt": null,
+      "cancellationReason": "",
+      "bookingReference": "EE-20261213-64EEA2",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.184Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.184Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea24"
+      },
+      "customer": {
+        "$oid": "6b1ed9641c8eeae696bde9f2"
+      },
+      "venue": {
+        "$oid": "6b1ed9651c8eeae696bdea01"
+      },
+      "eventType": {
+        "$oid": "6b1ed9651c8eeae696bde9f4"
+      },
+      "customEventName": "",
+      "eventDate": {
+        "$date": "2026-12-23T00:00:00Z"
+      },
+      "timeSlot": "evening",
+      "durationHours": 5,
+      "guestCount": 90,
+      "specialRequests": "Surprise cake reveal at 8:30 PM.",
+      "venueSnapshot": {
+        "name": "Sapphire Crown Banquet Hall",
+        "category": "banquet_hall",
+        "city": "Bengaluru",
+        "pricingModel": "per_person",
+        "basePrice": 30000,
+        "pricePerHour": 0,
+        "pricePerPerson": 750,
+        "cleaningFee": 3000
+      },
+      "services": [
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea18"
+          },
+          "name": "Royal Feast Buffet Catering",
+          "category": "catering",
+          "pricingType": "per_person",
+          "unitPrice": 850,
+          "quantity": 90,
+          "calculatedCost": 76500
+        },
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea1b"
+          },
+          "name": "Balloon & Theme Party Decor",
+          "category": "decoration",
+          "pricingType": "fixed",
+          "unitPrice": 12000,
+          "quantity": 1,
+          "calculatedCost": 12000
+        },
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea1e"
+          },
+          "name": "Live DJ & Sound Entertainment",
+          "category": "entertainment",
+          "pricingType": "hourly",
+          "unitPrice": 3500,
+          "quantity": 5,
+          "calculatedCost": 17500
+        }
+      ],
+      "billing": {
+        "venueCharge": 67500,
+        "cleaningFee": 3000,
+        "servicesTotal": 106000,
+        "subtotal": 176500,
+        "taxRate": 0.18,
+        "taxAmount": 31770,
+        "discountAmount": 0,
+        "totalAmount": 208270,
+        "currency": "INR"
+      },
+      "bookingStatus": "confirmed",
+      "paymentStatus": "paid",
+      "confirmedAt": {
+        "$date": "2026-12-13T17:44:05.186Z"
+      },
+      "cancelledAt": null,
+      "cancellationReason": "",
+      "bookingReference": "EE-20261213-4E3C42",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.188Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.188Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea26"
+      },
+      "customer": {
+        "$oid": "6b1ed9641c8eeae696bde9f3"
+      },
+      "venue": {
+        "$oid": "6b1ed9651c8eeae696bdea00"
+      },
+      "eventType": {
+        "$oid": "6b1ed9651c8eeae696bde9f8"
+      },
+      "customEventName": "",
+      "eventDate": {
+        "$date": "2026-12-28T00:00:00Z"
+      },
+      "timeSlot": "full_day",
+      "durationHours": 8,
+      "guestCount": 400,
+      "specialRequests": "Dual podium mics and livestreaming setup.",
+      "venueSnapshot": {
+        "name": "Deccan Summit Convention Centre",
+        "category": "convention_centre",
+        "city": "Hyderabad",
+        "pricingModel": "per_hour",
+        "basePrice": 20000,
+        "pricePerHour": 18000,
+        "pricePerPerson": 0,
+        "cleaningFee": 10000
+      },
+      "services": [
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea19"
+          },
+          "name": "Executive Corporate Tea & Lunch",
+          "category": "catering",
+          "pricingType": "per_person",
+          "unitPrice": 550,
+          "quantity": 400,
+          "calculatedCost": 220000
+        },
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea1c"
+          },
+          "name": "Candid & Traditional Photography",
+          "category": "photography",
+          "pricingType": "hourly",
+          "unitPrice": 4500,
+          "quantity": 8,
+          "calculatedCost": 36000
+        },
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea21"
+          },
+          "name": "End-to-End Event Coordinator",
+          "category": "event_planning",
+          "pricingType": "fixed",
+          "unitPrice": 20000,
+          "quantity": 1,
+          "calculatedCost": 20000
+        }
+      ],
+      "billing": {
+        "venueCharge": 144000,
+        "cleaningFee": 10000,
+        "servicesTotal": 276000,
+        "subtotal": 430000,
+        "taxRate": 0.18,
+        "taxAmount": 77400,
+        "discountAmount": 0,
+        "totalAmount": 507400,
+        "currency": "INR"
+      },
+      "bookingStatus": "pending",
+      "paymentStatus": "unpaid",
+      "confirmedAt": null,
+      "cancelledAt": null,
+      "cancellationReason": "",
+      "bookingReference": "EE-20261213-28EE4C",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.191Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.191Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea27"
+      },
+      "customer": {
+        "$oid": "6b1ed9641c8eeae696bde9f1"
+      },
+      "venue": {
+        "$oid": "6b1ed9651c8eeae696bdea02"
+      },
+      "eventType": {
+        "$oid": "6b1ed9651c8eeae696bde9f6"
+      },
+      "customEventName": "",
+      "eventDate": {
+        "$date": "2027-01-27T00:00:00Z"
+      },
+      "timeSlot": "evening",
+      "durationHours": 5,
+      "guestCount": 120,
+      "specialRequests": "Warm golden fairy lights across lawn.",
+      "venueSnapshot": {
+        "name": "Meadowbrook Open-Air Gardens",
+        "category": "outdoor_space",
+        "city": "Pune",
+        "pricingModel": "fixed",
+        "basePrice": 65000,
+        "pricePerHour": 0,
+        "pricePerPerson": 0,
+        "cleaningFee": 4500
+      },
+      "services": [
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea18"
+          },
+          "name": "Royal Feast Buffet Catering",
+          "category": "catering",
+          "pricingType": "per_person",
+          "unitPrice": 850,
+          "quantity": 120,
+          "calculatedCost": 102000
+        },
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea1f"
+          },
+          "name": "Acoustic Live Band",
+          "category": "entertainment",
+          "pricingType": "fixed",
+          "unitPrice": 24000,
+          "quantity": 1,
+          "calculatedCost": 24000
+        },
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea20"
+          },
+          "name": "Ambient & Architectural Lighting",
+          "category": "lighting",
+          "pricingType": "fixed",
+          "unitPrice": 15000,
+          "quantity": 1,
+          "calculatedCost": 15000
+        }
+      ],
+      "billing": {
+        "venueCharge": 65000,
+        "cleaningFee": 4500,
+        "servicesTotal": 141000,
+        "subtotal": 210500,
+        "taxRate": 0.18,
+        "taxAmount": 37890,
+        "discountAmount": 0,
+        "totalAmount": 248390,
+        "currency": "INR"
+      },
+      "bookingStatus": "confirmed",
+      "paymentStatus": "paid",
+      "confirmedAt": {
+        "$date": "2026-12-13T17:44:05.191Z"
+      },
+      "cancelledAt": null,
+      "cancellationReason": "",
+      "bookingReference": "EE-20261213-D2C908",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.192Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.192Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea29"
+      },
+      "customer": {
+        "$oid": "6b1ed9641c8eeae696bde9f2"
+      },
+      "venue": {
+        "$oid": "6b1ed9651c8eeae696bde9fd"
+      },
+      "eventType": {
+        "$oid": "6b1ed9651c8eeae696bde9f9"
+      },
+      "customEventName": "",
+      "eventDate": {
+        "$date": "2027-01-12T00:00:00Z"
+      },
+      "timeSlot": "morning",
+      "durationHours": 4,
+      "guestCount": 150,
+      "specialRequests": "",
+      "venueSnapshot": {
+        "name": "Emerald Palms Lakefront Resort",
+        "category": "resort",
+        "city": "Bengaluru",
+        "pricingModel": "hybrid",
+        "basePrice": 95000,
+        "pricePerHour": 5000,
+        "pricePerPerson": 350,
+        "cleaningFee": 7500
+      },
+      "services": [
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea18"
+          },
+          "name": "Royal Feast Buffet Catering",
+          "category": "catering",
+          "pricingType": "per_person",
+          "unitPrice": 850,
+          "quantity": 150,
+          "calculatedCost": 127500
+        },
+        {
+          "service": {
+            "$oid": "6b1ed9651c8eeae696bdea1d"
+          },
+          "name": "4K Cinematic Videography & Drone",
+          "category": "videography",
+          "pricingType": "fixed",
+          "unitPrice": 28000,
+          "quantity": 1,
+          "calculatedCost": 28000
+        }
+      ],
+      "billing": {
+        "venueCharge": 167500,
+        "cleaningFee": 7500,
+        "servicesTotal": 155500,
+        "subtotal": 330500,
+        "taxRate": 0.18,
+        "taxAmount": 59490,
+        "discountAmount": 0,
+        "totalAmount": 389990,
+        "currency": "INR"
+      },
+      "bookingStatus": "cancelled",
+      "paymentStatus": "unpaid",
+      "confirmedAt": null,
+      "cancelledAt": {
+        "$date": "2026-12-13T17:44:05.194Z"
+      },
+      "cancellationReason": "Rescheduling to next quarter.",
+      "bookingReference": "EE-20261213-274544",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.194Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.194Z"
+      },
+      "__v": 0
+    }
+  ],
+  "payments": [
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea23"
+      },
+      "booking": {
+        "$oid": "6b1ed9651c8eeae696bdea22"
+      },
+      "customer": {
+        "$oid": "6b1ed9641c8eeae696bde9f1"
+      },
+      "amount": 695610,
+      "currency": "INR",
+      "paymentMethod": "upi",
+      "paymentStatus": "completed",
+      "paidAt": {
+        "$date": "2026-12-13T17:44:05.185Z"
+      },
+      "refundedAt": null,
+      "refundReason": "",
+      "notes": "Seed payment for EE-20261213-64EEA2",
+      "transactionId": "TXN-MXM4UXXD-67FB5099",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.186Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.186Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea25"
+      },
+      "booking": {
+        "$oid": "6b1ed9651c8eeae696bdea24"
+      },
+      "customer": {
+        "$oid": "6b1ed9641c8eeae696bde9f2"
+      },
+      "amount": 208270,
+      "currency": "INR",
+      "paymentMethod": "card",
+      "paymentStatus": "completed",
+      "paidAt": {
+        "$date": "2026-12-13T17:44:05.189Z"
+      },
+      "refundedAt": null,
+      "refundReason": "",
+      "notes": "Seed payment for EE-20261213-4E3C42",
+      "transactionId": "TXN-MXM4UXXH-A6BB5160",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.189Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.189Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b1ed9651c8eeae696bdea28"
+      },
+      "booking": {
+        "$oid": "6b1ed9651c8eeae696bdea27"
+      },
+      "customer": {
+        "$oid": "6b1ed9641c8eeae696bde9f1"
+      },
+      "amount": 248390,
+      "currency": "INR",
+      "paymentMethod": "netbanking",
+      "paymentStatus": "completed",
+      "paidAt": {
+        "$date": "2026-12-13T17:44:05.193Z"
+      },
+      "refundedAt": null,
+      "refundReason": "",
+      "notes": "Seed payment for EE-20261213-D2C908",
+      "transactionId": "TXN-MXM4UXXL-779802EE",
+      "createdAt": {
+        "$date": "2026-12-13T17:44:05.193Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-13T17:44:05.193Z"
+      },
+      "__v": 0
+    }
+  ]
+}

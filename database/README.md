@@ -8,6 +8,9 @@ This directory contains the complete MongoDB (NoSQL) database architecture, `$js
 database/
 ├── schemas/
 │   └── collections_validation.js    # Native MongoDB $jsonSchema validators & index creation
+├── seed/
+│   ├── sample_data.json             # Complete Extended JSON snapshot of all 6 collections
+│   └── seed_database.js             # Idempotent mongosh seed script (preserves ObjectId refs)
 ├── queries/
 │   ├── 01_crud_operations.js        # Insert, Find, Update, Delete demonstrations
 │   ├── 02_filtering_search_availability.js # Multi-criteria venue search & overlap prevention
@@ -67,16 +70,48 @@ database/
 
 ---
 
-## 3. Running Database Scripts (`mongosh`)
+## 3. Setting Up & Populating MongoDB After Cloning from GitHub
 
-Ensure MongoDB is running on `127.0.0.1:27017` and the database is seeded:
+Because GitHub only stores code (not your local MongoDB data files), follow these steps on any new machine to recreate `eventease_db` with all **users, events, 28 venues, services, bookings, and payments** (preserving all `ObjectId` relationships):
+
+### Step 1: Start Local MongoDB
+Make sure MongoDB Community Server and `mongosh` are installed, then start `mongod`:
+```cmd
+"C:\Program Files\MongoDB\Server\9.0\bin\mongod.exe" --dbpath "C:\mongodb-data" --port 27017
+```
+*(Create `C:\mongodb-data` first if it doesn't exist, or use your default MongoDB Windows service.)*
+
+### Step 2: Populate All 6 Collections (`seed_database.js`)
+From the **project root directory**, run:
+```cmd
+mongosh mongodb://127.0.0.1:27017/eventease_db database/seed/seed_database.js
+```
+- **Safe & Idempotent:** Uses `$setOnInsert` with `upsert: true` on `_id`. Running it multiple times will **never** create duplicate records or overwrite existing data.
+- **Preserves Relationships:** Uses MongoDB Extended JSON (`sample_data.json`) so every `ObjectId` reference (`bookings.customer`, `bookings.venue`, `bookings.eventType`, `bookings.services.service`, `venues.supportedEventTypes`, `payments.booking`) stays 100% intact.
+
+### Step 3: Apply Native `$jsonSchema` Validation (Recommended)
+```cmd
+mongosh mongodb://127.0.0.1:27017/eventease_db database/schemas/collections_validation.js
+```
+
+### Step 4: Verify Populated Records
+```cmd
+mongosh mongodb://127.0.0.1:27017/eventease_db --eval "['users','events','venues','services','bookings','payments'].forEach(c => print(c + ': ' + db[c].countDocuments()))"
+```
+
+### Step 5: Connect Backend & Frontend
+1. Copy `eventease-backend/.env.example` to `eventease-backend/.env` (`MONGODB_URI=mongodb://127.0.0.1:27017/eventease_db`).
+2. In `eventease-backend/`: `npm install` then `npm start`.
+3. In `frontend/`: `npm install` then `npm run dev`.
+
+---
+
+## 4. Running Database Query Scripts (`mongosh`)
+
+Ensure MongoDB is running on `127.0.0.1:27017` and `eventease_db` is populated:
 
 ```bash
-# 1. Seed initial data & apply native $jsonSchema validators (from eventease-backend/)
-npm run seed
-npm run db:validate
-
-# 2. Run mongosh demonstration scripts (from project root)
+# Run mongosh demonstration scripts (from project root)
 mongosh mongodb://127.0.0.1:27017/eventease_db database/schemas/collections_validation.js
 mongosh mongodb://127.0.0.1:27017/eventease_db database/queries/01_crud_operations.js
 mongosh mongodb://127.0.0.1:27017/eventease_db database/queries/02_filtering_search_availability.js
