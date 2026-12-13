@@ -89,7 +89,7 @@ const serviceSchema = new mongoose.Schema(
 serviceSchema.index({ category: 1, isAvailable: 1 });
 serviceSchema.index({ pricingType: 1, price: 1 });
 
-serviceSchema.pre('validate', function setDefaultUnitLabel(next) {
+serviceSchema.pre('validate', function setDefaultUnitLabel() {
   if (!this.unitLabel) {
     const labels = {
       fixed: 'per event',
@@ -98,7 +98,6 @@ serviceSchema.pre('validate', function setDefaultUnitLabel(next) {
     };
     this.unitLabel = labels[this.pricingType] || 'per unit';
   }
-  next();
 });
 
 module.exports = mongoose.model('Service', serviceSchema);

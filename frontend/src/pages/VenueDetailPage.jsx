@@ -1,5 +1,6 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import { apiRequest } from '../services/api';
 import {
   AlertTriangle,
   ArrowLeft,
@@ -36,10 +37,39 @@ export default function VenueDetailPage() {
   const [notes, setNotes] = useState('');
   const [payNow, setPayNow] = useState(true);
   const [errorMsg, setErrorMsg] = useState('');
+  const [liveAvailability, setLiveAvailability] = useState(null);
 
   const selectedSlot = TIME_SLOTS.find((s) => s.id === timeSlotId) || TIME_SLOTS[2];
 
+  useEffect(() => {
+    let active = true;
+    async function checkLive() {
+      if (!venue?._id || !eventDate || !timeSlotId) return;
+      try {
+        const backendSlot = timeSlotId === 'fullday' ? 'full_day' : timeSlotId;
+        const res = await apiRequest(
+          `/venues/${venue._id}/availability?date=${eventDate}&timeSlot=${backendSlot}`
+        );
+        if (active && res.data) {
+          const slotCheck = res.data.requestedSlot || res.data;
+          setLiveAvailability({
+            available: Boolean(slotCheck?.available),
+            conflictingBooking: slotCheck?.conflicts?.[0] || null,
+            reason: slotCheck?.reason || null,
+          });
+        }
+      } catch {
+        if (active) setLiveAvailability(null);
+      }
+    }
+    checkLive();
+    return () => {
+      active = false;
+    };
+  }, [venue?._id, eventDate, timeSlotId]);
+
   const availability = useMemo(() => {
+    if (liveAvailability !== null) return liveAvailability;
     if (!venue) return { available: false, conflictingBooking: null };
     return checkVenueAvailability({
       venueId: venue._id,
@@ -47,7 +77,7 @@ export default function VenueDetailPage() {
       timeSlotId,
       bookings,
     });
-  }, [venue, eventDate, timeSlotId, bookings]);
+  }, [liveAvailability, venue, eventDate, timeSlotId, bookings]);
 
   const selectedServices = useMemo(
     () => services.filter((s) => selectedServiceIds.includes(s._id)),
@@ -94,7 +124,7 @@ export default function VenueDetailPage() {
       ? `Recommended capacity for this venue is ${venue.minCapacity} – ${venue.maxCapacity} guests.`
       : '';
 
-  const handleConfirmBooking = (e) => {
+  const handleConfirmBooking = async (e) => {
     e.preventDefault();
     setErrorMsg('');
 
@@ -118,7 +148,7 @@ export default function VenueDetailPage() {
       return;
     }
 
-    const result = createBooking({
+    const result = await createBooking({
       userId: currentUser._id,
       customerName: currentUser.name,
       customerEmail: currentUser.email,
@@ -491,11 +521,21 @@ export default function VenueDetailPage() {
                   <>
                     <XCircle className="h-4 w-4 shrink-0 text-rose-600 mt-0.5" />
                     <div>
-                      <p className="font-semibold">Overlapping Booking Detected</p>
+                      <p className="font-semibold">
+                        {availability.reason ? 'Slot Unavailable' : 'Overlapping Booking Detected'}
+                      </p>
                       <p className="text-rose-700">
-                        Already reserved for {availability.conflictingBooking?.eventType} (
-                        {availability.conflictingBooking?.timeSlotLabel}). Choose another date or
-                        session.
+                        {availability.reason
+                          ? availability.reason
+                          : `Already reserved${
+                              availability.conflictingBooking?.eventType
+                                ? ` for ${availability.conflictingBooking.eventType}`
+                                : ''
+                            }${
+                              availability.conflictingBooking?.bookingReference
+                                ? ` (Ref: ${availability.conflictingBooking.bookingReference})`
+                                : ''
+                            }. Choose another date or session.`}
                       </p>
                     </div>
                   </>

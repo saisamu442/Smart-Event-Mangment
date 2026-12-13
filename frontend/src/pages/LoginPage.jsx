@@ -13,9 +13,9 @@ export default function LoginPage() {
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
 
-  const performLogin = (loginEmail, loginPassword) => {
+  const performLogin = async (loginEmail, loginPassword) => {
     setError('');
-    const res = login(loginEmail, loginPassword);
+    const res = await login(loginEmail, loginPassword);
     if (!res.success) {
       setError(res.error);
       return;
@@ -65,7 +65,7 @@ export default function LoginPage() {
             <div className="grid grid-cols-2 gap-2">
               <button
                 type="button"
-                onClick={() => performLogin('ananya@example.com', 'password123')}
+                onClick={() => performLogin('ananya@example.com', 'Customer@123')}
                 className="flex items-center justify-center gap-1.5 rounded-xl bg-white/95 px-3 py-2 text-xs font-semibold text-zinc-900 hover:bg-white cursor-pointer"
               >
                 <User className="h-3.5 w-3.5 text-amber-700" />
@@ -73,7 +73,7 @@ export default function LoginPage() {
               </button>
               <button
                 type="button"
-                onClick={() => performLogin('admin@eventease.in', 'admin123')}
+                onClick={() => performLogin('admin@eventease.com', 'Admin@123')}
                 className="flex items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-3 py-2 text-xs font-semibold text-zinc-950 hover:bg-amber-400 cursor-pointer"
               >
                 <Shield className="h-3.5 w-3.5" />
@@ -146,14 +146,14 @@ export default function LoginPage() {
             <div className="grid grid-cols-2 gap-2">
               <button
                 type="button"
-                onClick={() => performLogin('ananya@example.com', 'password123')}
+                onClick={() => performLogin('ananya@example.com', 'Customer@123')}
                 className="rounded-lg border border-zinc-300 bg-white py-2 text-xs font-semibold text-zinc-900"
               >
                 Customer Demo
               </button>
               <button
                 type="button"
-                onClick={() => performLogin('admin@eventease.in', 'admin123')}
+                onClick={() => performLogin('admin@eventease.com', 'Admin@123')}
                 className="rounded-lg bg-amber-500 py-2 text-xs font-semibold text-zinc-950"
               >
                 Admin Demo

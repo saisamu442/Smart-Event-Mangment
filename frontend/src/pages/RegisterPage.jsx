@@ -16,7 +16,7 @@ export default function RegisterPage() {
   });
   const [error, setError] = useState('');
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
 
@@ -30,7 +30,7 @@ export default function RegisterPage() {
       return;
     }
 
-    const res = register(form);
+    const res = await register(form);
     if (!res.success) {
       setError(res.error);
       return;

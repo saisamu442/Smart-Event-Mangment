@@ -89,11 +89,10 @@ paymentSchema.index({ booking: 1, createdAt: -1 });
 paymentSchema.index({ customer: 1, paymentStatus: 1 });
 paymentSchema.index({ paymentStatus: 1, paidAt: -1 });
 
-paymentSchema.pre('validate', function setTransactionId(next) {
+paymentSchema.pre('validate', function setTransactionId() {
   if (!this.transactionId) {
     this.transactionId = generateTransactionId();
   }
-  next();
 });
 
 module.exports = mongoose.model('Payment', paymentSchema);

@@ -1,30 +1,38 @@
-/**
- * API Service Layer (Ready for Express.js + MongoDB + JWT integration)
- *
- * When the Express backend is connected, set VITE_API_URL in .env
- * (e.g. http://localhost:5000/api) and swap the localStorage adapters
- * with fetch/axios calls to the corresponding REST endpoints.
- */
-
 const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
 
-export function getAuthHeaders() {
-  const token = localStorage.getItem('eventease_token');
-  return {
-    'Content-Type': 'application/json',
-    ...(token ? { Authorization: `Bearer ${token}` } : {}),
-  };
+export function getToken() {
+  return localStorage.getItem('eventease_token');
 }
 
-export const API_ENDPOINTS = {
-  AUTH: {
-    LOGIN: `${API_BASE_URL}/auth/login`,
-    REGISTER: `${API_BASE_URL}/auth/register`,
-    ME: `${API_BASE_URL}/auth/me`,
-  },
-  VENUES: `${API_BASE_URL}/venues`,
-  EVENTS: `${API_BASE_URL}/events`,
-  SERVICES: `${API_BASE_URL}/services`,
-  BOOKINGS: `${API_BASE_URL}/bookings`,
-  ANALYTICS: `${API_BASE_URL}/admin/analytics`,
-};
+export function setToken(token) {
+  if (token) {
+    localStorage.setItem('eventease_token', token);
+  } else {
+    localStorage.removeItem('eventease_token');
+  }
+}
+
+export async function apiRequest(path, { method = 'GET', body = null, auth = false } = {}) {
+  const headers = { 'Content-Type': 'application/json' };
+  const token = getToken();
+  if (auth && token) {
+    headers.Authorization = `Bearer ${token}`;
+  } else if (token) {
+    headers.Authorization = `Bearer ${token}`;
+  }
+
+  const res = await fetch(`${API_BASE_URL}${path}`, {
+    method,
+    headers,
+    body: body ? JSON.stringify(body) : undefined,
+  });
+
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const err = new Error(json.message || `Request failed (${res.status})`);
+    err.status = res.status;
+    err.data = json;
+    throw err;
+  }
+  return json;
+}

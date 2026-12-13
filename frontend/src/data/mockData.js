@@ -16,6 +16,8 @@ export const LOCATIONS = [
   'Mumbai',
   'Hyderabad',
   'Chennai',
+  'Mysuru',
+  'Pune',
   'Jaipur',
   'Goa',
   'Delhi NCR',

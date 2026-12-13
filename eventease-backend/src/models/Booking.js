@@ -189,7 +189,7 @@ bookingSchema.index(
   }
 );
 
-bookingSchema.pre('validate', function prepareBooking(next) {
+bookingSchema.pre('validate', function prepareBooking() {
   if (!this.bookingReference) {
     this.bookingReference = generateBookingRef();
   }
@@ -199,7 +199,6 @@ bookingSchema.pre('validate', function prepareBooking(next) {
       this.eventDate = normalized;
     }
   }
-  next();
 });
 
 module.exports = mongoose.model('Booking', bookingSchema);

@@ -206,12 +206,11 @@ venueSchema.index({ 'capacity.minGuests': 1, 'capacity.maxGuests': 1 });
 venueSchema.index({ 'pricing.basePrice': 1 });
 venueSchema.index({ supportedEventTypes: 1 });
 
-venueSchema.pre('validate', function generateVenueSlug(next) {
+venueSchema.pre('validate', function generateVenueSlug() {
   if (this.name && (!this.slug || this.isModified('name'))) {
     const cityPart = this.location?.city ? `-${slugify(this.location.city)}` : '';
     this.slug = `${slugify(this.name)}${cityPart}`;
   }
-  next();
 });
 
 module.exports = mongoose.model('Venue', venueSchema);

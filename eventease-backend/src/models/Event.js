@@ -85,11 +85,10 @@ const eventSchema = new mongoose.Schema(
 
 eventSchema.index({ isActive: 1, categoryType: 1 });
 
-eventSchema.pre('validate', function generateSlug(next) {
+eventSchema.pre('validate', function generateSlug() {
   if (this.name && (!this.slug || this.isModified('name'))) {
     this.slug = slugify(this.name);
   }
-  next();
 });
 
 module.exports = mongoose.model('Event', eventSchema);
