@@ -51,7 +51,7 @@ export default function VenueDetailPage() {
           `/venues/${venue._id}/availability?date=${eventDate}&timeSlot=${backendSlot}`
         );
         if (active && res.data) {
-          const slotCheck = res.data.requestedSlot || res.data;
+          const slotCheck = res.data.requestedSlotCheck || res.data.requestedSlot || res.data;
           setLiveAvailability({
             available: Boolean(slotCheck?.available),
             conflictingBooking: slotCheck?.conflicts?.[0] || null,

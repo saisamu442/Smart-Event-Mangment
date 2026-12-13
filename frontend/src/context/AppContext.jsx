@@ -217,20 +217,16 @@ export function AppProvider({ children }) {
             },
           });
         } else {
-          await apiRequest(`/bookings/${bookingId}/status`, {
+          await apiRequest(`/bookings/${bookingId}/confirm`, {
             method: 'PATCH',
             auth: true,
-            body: { bookingStatus: 'confirmed' },
           });
         }
       } else {
-        await apiRequest(`/bookings/${bookingId}/status`, {
+        const actionPath = bookingStatus === 'Completed' ? 'complete' : 'confirm';
+        await apiRequest(`/bookings/${bookingId}/${actionPath}`, {
           method: 'PATCH',
           auth: true,
-          body: {
-            ...(bookingStatus ? { bookingStatus: bookingStatus.toLowerCase() } : {}),
-            ...(paymentStatus ? { paymentStatus: paymentStatus.toLowerCase() } : {}),
-          },
         });
       }
 
