@@ -25,6 +25,10 @@ Smart-Event-Mangment/
 
 ## Running the Frontend
 
+
+
+sakchaam has built backend also just the database left good job!!
+
 ```bash
 cd frontend
 npm install
