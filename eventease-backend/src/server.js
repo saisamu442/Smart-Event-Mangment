@@ -1,12 +1,14 @@
 const app = require('./app');
 const config = require('./config/env');
 const { connectDB, disconnectDB } = require('./config/db');
+const { autoSeedIfEmpty } = require('./seeds/autoSeed');
 
 let server;
 
 async function startServer() {
   try {
     await connectDB();
+    await autoSeedIfEmpty();
     server = app.listen(config.port, () => {
       console.log(
         `[EventEase] Server running in ${config.nodeEnv} mode on http://localhost:${config.port}`
